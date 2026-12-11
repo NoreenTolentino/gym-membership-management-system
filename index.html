@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>N’s Gym</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="login" class="login">
+    <div class="login-hero">
+      <h2>Every member, payment, and visit in one place.</h2>
+      <p>Built for the front desk and the gym owner.</p>
+    </div>
+    <div class="login-box">
+      <h1>N’s Gym</h1>
+      <p>Welcome back.</p>
+      <button class="primary" data-act="login">Log in</button>
+      <small>Demo access. No username or password needed.</small>
+    </div>
+  </div>
+
+  <div id="app" hidden>
+    <aside class="sidebar">
+      <div class="brand">N’s Gym<span>Membership Management System</span></div>
+      <button class="menu" data-act="menu">Menu</button>
+      <nav id="nav" aria-label="Main menu">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#checkin">Check-in</a>
+        <a href="#members">Members</a>
+        <a href="#payments">Payments</a>
+        <a href="#plans">Membership plans</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#classes">Class schedule</a>
+        <a href="#equipment">Equipment</a>
+        <a href="#attendance">Attendance</a>
+        <a href="#products">Products</a>
+        <a href="#expenses">Expenses</a>
+        <a href="#reports">Reports</a>
+        <a href="#backup">Backup</a>
+      </nav>
+      <button class="logout" data-act="logout">Log out</button>
+    </aside>
+
+    <main>
+      <section class="page" data-page="dashboard" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Dashboard</h1>
+            <p>How the gym is doing today.</p>
+          </div>
+        </header>
+        <div id="view-dashboard"></div>
+      </section>
+
+      <section class="page" data-page="checkin" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Check-in</h1>
+            <p>Confirm a membership at the front desk.</p>
+          </div>
+        </header>
+        <div class="panel checkin">
+          <form id="check">
+            <input name="who" list="names" placeholder="Type member name" autocomplete="off" required>
+            <button class="primary">Check in</button>
+          </form>
+          <button type="button" data-act="daypass">Walk-in day pass</button>
+          <datalist id="names"></datalist>
+          <div id="result" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="page" data-page="members" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Members</h1>
+            <p>Register, renew, and manage members.</p>
+          </div>
+          <div class="tools">
+            <input type="search" placeholder="Search members" aria-label="Search">
+            <button class="primary" data-act="edit" data-id="members:">Add member</button>
+          </div>
+        </header>
+        <div class="chips"><button data-act="filter" data-id="All">All</button><button data-act="filter" data-id="Active">Active</button><button data-act="filter" data-id="Expiring soon">Expiring soon</button><button data-act="filter" data-id="Expired">Expired</button><button data-act="filter" data-id="No payment yet">No payment yet</button></div>
+        <div id="view-members"></div>
+      </section>
+
+      <section class="page" data-page="payments" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Payments</h1>
+            <p>Payment history and receipts.</p>
+          </div>
+        </header>
+        <div id="view-payments"></div>
+      </section>
+
+      <section class="page" data-page="plans" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Membership plans</h1>
+            <p>Pricing and perks.</p>
+          </div>
+          <div class="tools">
+            <input type="search" placeholder="Search membership plans" aria-label="Search">
+            <button class="primary" data-act="edit" data-id="plans:">Add plan</button>
+          </div>
+        </header>
+        <div id="view-plans"></div>
+      </section>
+
+      <section class="page" data-page="trainers" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Trainers</h1>
+            <p>Your coaching team.</p>
+          </div>
+          <div class="tools">
+            <input type="search" placeholder="Search trainers" aria-label="Search">
+            <button class="primary" data-act="edit" data-id="trainers:">Add trainer</button>
+          </div>
+        </header>
+        <div id="view-trainers"></div>
+      </section>
+
+      <section class="page" data-page="classes" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Class schedule</h1>
+            <p>Weekly classes and coaches.</p>
+          </div>
+          <div class="tools">
+            <input type="search" placeholder="Search class schedule" aria-label="Search">
+            <button class="primary" data-act="edit" data-id="classes:">Add class</button>
+          </div>
+        </header>
+        <div id="view-classes"></div>
+      </section>
+
+      <section class="page" data-page="equipment" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Equipment</h1>
+            <p>Condition and next maintenance check.</p>
+          </div>
+          <div class="tools">
+            <input type="search" placeholder="Search equipment" aria-label="Search">
+            <button class="primary" data-act="edit" data-id="equipment:">Add equipment</button>
+          </div>
+        </header>
+        <div id="view-equipment"></div>
+      </section>
+
+      <section class="page" data-page="attendance" hidden>
+        <header class="page-head">
+          <h1>Attendance</h1>
+          
+        </header>
+        <div id="view-attendance"></div>
+      </section>
+
+      <section class="page" data-page="products" hidden>
+        <header class="page-head">
+          <h1>Products</h1>
+          <div class="tools"><input type="search" placeholder="Search" aria-label="Search"><button class="primary" data-act="edit" data-id="products:">Add product</button></div>
+        </header>
+        <div id="view-products"></div>
+      </section>
+
+      <section class="page" data-page="expenses" hidden>
+        <header class="page-head">
+          <h1>Expenses</h1>
+          <div class="tools"><input type="search" placeholder="Search" aria-label="Search"><button class="primary" data-act="edit" data-id="expenses:">Add expense</button></div>
+        </header>
+        <div id="view-expenses"></div>
+      </section>
+
+      <section class="page" data-page="reports" hidden>
+        <header class="page-head">
+          <h1>Reports</h1>
+          <button class="primary" data-act="csv">Export CSV</button>
+        </header>
+        <div id="view-reports"></div>
+      </section>
+
+      <section class="page" data-page="backup" hidden>
+        <header class="page-head">
+          <div>
+            <h1>Backup</h1>
+            <p>Keep your records safe.</p>
+          </div>
+        </header>
+        <div class="panel">
+          <h2>Download a copy</h2>
+          <p>Save all members, payments, and records to a file.</p>
+          <button class="primary" data-act="export">Download backup</button>
+        </div>
+        <div class="panel">
+          <h2>Restore a copy</h2>
+          <p>This replaces the current data.</p>
+          <input type="file" id="file" accept=".json">
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog id="dialog"></dialog>
+  <div id="receipt"></div>
+  <script src="js/store.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
