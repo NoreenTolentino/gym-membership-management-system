@@ -15,4 +15,5 @@ A responsive gym membership management system built with HTML, CSS, and JavaScri
 - One-click demo login (not real security)
 
 ## Run
+
 Open `index.html` in a browser.
