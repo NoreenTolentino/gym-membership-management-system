@@ -17,16 +17,3 @@ A responsive gym membership management system built with HTML, CSS, and JavaScri
 ## Run
 
 Open `index.html` in a browser.
-
-## Project structure
-
-```
-gym-membership-management-system/
-├── index.html
-├── README.md
-├── css/style.css
-└── js/
-    ├── app.js
-    ├── render.js
-    └── store.js
-```
