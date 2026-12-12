@@ -2,7 +2,11 @@
 
 A responsive gym membership management system built with HTML, CSS, and JavaScript.
 
+<<<<<<< HEAD
 **Live preview:**
+=======
+**Live Site:** https://noreentolentino.github.io/gym-membership-management-system/
+>>>>>>> ac194bc26800413ccdb071f5aff9ad744d645706
 
 ## Features
 
@@ -17,16 +21,3 @@ A responsive gym membership management system built with HTML, CSS, and JavaScri
 ## Run
 
 Open `index.html` in a browser.
-
-## Project structure
-
-```
-gym-membership-management-system/
-├── index.html
-├── README.md
-├── css/style.css
-└── js/
-    ├── app.js
-    ├── render.js
-    └── store.js
-```
