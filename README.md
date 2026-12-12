@@ -2,7 +2,7 @@
 
 A responsive gym membership management system built with HTML, CSS, and JavaScript.
 
-**Live preview:** https://your-username.github.io/gym-membership-management-system/
+**Live preview:**
 
 ## Features
 
@@ -12,7 +12,7 @@ A responsive gym membership management system built with HTML, CSS, and JavaScri
 - Trainers, class schedule, equipment, products, and expenses
 - Attendance log and monthly reports with CSV export
 - Backup and restore, data saved in the browser (localStorage)
-- One-click demo login (not real security)
+- Demo login with the account pre-filled (admin / admin123), not real security
 
 ## Run
 

@@ -15,8 +15,17 @@
     <div class="login-box">
       <h1>N’s Gym</h1>
       <p>Welcome back.</p>
-      <button class="primary" data-act="login">Log in</button>
-      <small>Demo access. No username or password needed.</small>
+      <form id="loginForm">
+        <label>Username
+          <input name="username" value="admin" autocomplete="username" required>
+        </label>
+        <label>Password
+          <input name="password" type="password" value="admin123" autocomplete="current-password" required>
+        </label>
+        <p id="loginError" role="alert" hidden>Wrong username or password.</p>
+        <button class="primary">Log in</button>
+      </form>
+      <small>Demo account. The login details are already filled in.</small>
     </div>
   </div>
 

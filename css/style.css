@@ -469,3 +469,17 @@ nav svg {
   background: var(--ink);
   color: #fff;
 }
+
+#loginForm {
+  display: grid;
+  gap: 14px;
+  margin-top: 8px;
+}
+#loginForm input {
+  width: 100%;
+}
+#loginError {
+  margin: 0;
+  color: #a3330f;
+  font-size: 0.9rem;
+}

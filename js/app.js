@@ -79,7 +79,6 @@ const actions = {
     a.download = 'gym-report.csv';
     a.click();
   },
-  login: () => session(true),
   logout: () => session(false),
   close: () => $('#dialog').close(),
   edit: (ref) => {
@@ -144,6 +143,14 @@ const actions = {
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-act]');
   if (b) actions[b.dataset.act](b.dataset.id);
+});
+document.addEventListener('submit', (e) => {
+  if (e.target.id !== 'loginForm') return;
+  e.preventDefault();
+  const { username, password } = e.target;
+  const valid = username.value === 'admin' && password.value === 'admin123';
+  $('#loginError').hidden = valid;
+  if (valid) session(true);
 });
 document.addEventListener('input', (e) => {
   if (e.target.type === 'search')
